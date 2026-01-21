@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranav Ghadge - Full-Stack Developer & Computer Engineering Student</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="loader" id="pageLoader">
+        <div class="loader-content">
+            <div class="loader-circle"></div>
+            <p>Loading Portfolio</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">&lt;/&gt;</span>
+                <span class="logo-text">Pranav Ghadge</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-background">
+            <div class="gradient-blob blob-1"></div>
+            <div class="gradient-blob blob-2"></div>
+            <div class="gradient-blob blob-3"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="word">Full-Stack</span>
+                    <span class="word">Web</span>
+                    <span class="word">Developer</span>
+                </h1>
+                <p class="hero-subtitle">Building scalable, user-friendly applications with Django, JavaScript, and modern technologies</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            
+            <div class="hero-graphic">
+                <div class="floating-card card-1">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-rocket"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll to explore</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="pfp.jpeg" alt="Pranav Ghadge - Full-Stack Developer" class="profile-image">
+                    </div>
+                </div>
+                
+                <div class="about-text">
+                    <p class="about-intro">
+                        Hi! I'm a third-year Computer Engineering student with a strong passion for full-stack web development and data-driven applications. I specialize in building real-world projects using Django, JavaScript, and modern frontend technologies.
+                    </p>
+                    
+                    <p class="about-bio">
+                        I enjoy transforming ideas into scalable, user-friendly solutions with clean design and efficient backend logic. My focus is on writing maintainable code and creating intuitive user experiences that solve real-world problems.
+                    </p>
+                    
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <h4>Full-Stack Developer</h4>
+                            <p>Expert in Django backend and modern JavaScript frontend frameworks</p>
+                        </div>
+                        <div class="highlight-item">
+                            <h4>Project Builder</h4>
+                            <p>Experienced in building real-world applications from concept to deployment</p>
+                        </div>
+                        <div class="highlight-item">
+                            <h4>Continuous Learner</h4>
+                            <p>Always exploring new technologies and best practices in web development</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- Frontend -->
+                <div class="skill-category" data-category="Frontend">
+                    <h3 class="category-title">Frontend</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">HTML5</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">CSS3</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Responsive UI/UX</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="skill-category" data-category="Backend">
+                    <h3 class="category-title">Backend</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Python (Django)</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Node.js</span>
+                                <span class="skill-percentage">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Java</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">REST API Development</span>
+                                <span class="skill-percentage">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Database -->
+                <div class="skill-category" data-category="Database">
+                    <h3 class="category-title">Databases</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">MySQL</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">PostgreSQL</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">SQLite</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Database Design & Queries</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-category" data-category="Tools">
+                    <h3 class="category-title">Tools & DevOps</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Git & GitHub</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">VS Code</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Canva (Design & Presentations)</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Power BI (Dashboards & Reports)</span>
+                                <span class="skill-percentage">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-tilt>
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-ticket-alt"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <h4>Movie Ticket Booking System</h4>
+                                <p>Web-based movie ticket booking application</p>
+                                <div class="tech-stack">
+                                    <span>JavaScript</span>
+                                    <span>HTML</span>
+                                    <span>CSS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Movie Ticket Booking System</h3>
+                        <p>A web-based movie ticket booking application that allows users to select movies and book tickets through an interactive interface.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/ghadgepranav02/MovieTicketBooking" class="project-link">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-tilt>
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-map-location-dot"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <h4>Travelling Website</h4>
+                                <p>Travel-themed website with destinations and content</p>
+                                <div class="tech-stack">
+                                    <span>TypeScript</span>
+                                    <span>HTML</span>
+                                    <span>CSS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Travelling Website</h3>
+                        <p>A travel-themed website showcasing destinations and travel-related content with a clean and structured layout.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/ghadgepranav02/Travelling-Website" class="project-link">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-tilt>
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-shopping-bag"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <h4>Amazon Clone</h4>
+                                <p>Responsive e-commerce website with Amazon UI</p>
+                                <div class="tech-stack">
+                                    <span>HTML</span>
+                                    <span>CSS</span>
+                                    <span>JavaScript</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Amazon Clone</h3>
+                        <p>A responsive e-commerce website replicating Amazon's UI, including product listings, navigation bar, and interactive components.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/ghadgepranav02/Amazon-Clone" class="project-link">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-tilt>
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-tv"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <h4>ChillQuest</h4>
+                                <p>Entertainment discovery and recommendation platform</p>
+                                <div class="tech-stack">
+                                    <span>HTML/CSS</span>
+                                    <span>JavaScript</span>
+                                    <span>API Integration</span>
+                                    <span>Responsive Design</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>ChillQuest – Café & Restaurant Finder</h3>
+                        <p>A website to discover cafés and restaurants, designed with a clean UI to help users explore places to hang out.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/ghadgepranav02/chillquest" class="project-link">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card" data-tilt>
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="overlay-content">
+                                <h4>Snake Game</h4>
+                                <p>Classic snake game implementation with modern UI</p>
+                                <div class="tech-stack">
+                                    <span>Python</span>
+                                    <span>Tkinter</span>
+                                    <span>Game Logic</span>
+                                    <span>UI/UX</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Snake Game</h3>
+                        <p>A classic Snake game implemented in Python with simple game logic and real-time user interaction.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/ghadgepranav02/Snake-Game" class="project-link">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Experience & Education</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="timeline">
+                <!-- Experience 1 -->
+                <div class="timeline-item" data-type="experience">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Web Development Intern</h3>
+                            <span class="timeline-date">June 2024</span>
+                        </div>
+                        <p class="timeline-company">Shah and Anchor Kutchhi Engineering College (SAKEC)</p>
+                        <p class="timeline-description">
+                            Learned complete web development fundamentals including HTML5, CSS3, and JavaScript. Collaborated with senior developers on front-end optimization, user interface improvements, and best practices. Built responsive web applications and created a nice project implementing REST APIs and database queries for dynamic content management.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Experience 2 -->
+                <div class="timeline-item" data-type="experience">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Technical Support & ERP Support</h3>
+                            <span class="timeline-date">2025 - Present</span>
+                        </div>
+                        <p class="timeline-company">Kesari Tours</p>
+                        <p class="timeline-description">
+                            Working on full-stack development including both backend and frontend systems. Providing technical support for enterprise systems and ERP solutions. Troubleshooting software issues, implementing system improvements, managing database queries, and building solutions with modern web technologies for smooth business operations.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Education 1 -->
+                <div class="timeline-item" data-type="education">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Bachelor of Technology in Computer Engineering</h3>
+                            <span class="timeline-date">Currently Pursuing (3rd Year)</span>
+                        </div>
+                        <p class="timeline-company">Shah and Anchor Kutchhi Engineering College (SAKEC)</p>
+                        <p class="timeline-description">
+                            Specialization in Full-Stack Web Development and Software Systems. Coursework includes DSA, Database Management, Web Technologies, and Cloud Computing.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Experience 3 -->
+                <div class="timeline-item" data-type="experience">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Junior Full-Stack Developer</h3>
+                            <span class="timeline-date">2019 - 2020</span>
+                        </div>
+                        <p class="timeline-company">StartUp Ventures</p>
+                        <p class="timeline-description">
+                            Built responsive web applications and contributed to backend API development. Gained experience with modern frameworks and agile development methodologies.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-background">
+            <div class="gradient-blob blob-4"></div>
+            <div class="gradient-blob blob-5"></div>
+        </div>
+
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Let's Connect</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Email</h4>
+                            <p><a href="mailto:ghadge2022@gmail.com">ghadge2022@gmail.com</a></p>
+                        </div>
+                        <div class="info-content">
+                            <h4>Location</h4>
+                            <p>India</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Phone</h4>
+                            <p><a href="tel:+919653177944">+91 9653177944</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required class="form-input">
+                        <div class="input-border"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required class="form-input">
+                        <div class="input-border"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required class="form-input">
+                        <div class="input-border"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required class="form-input"></textarea>
+                        <div class="input-border"></div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/ghadgepranav02" class="social-icon" title="GitHub" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/pranav-ghadge-40a484357" class="social-icon" title="LinkedIn" target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Pranav Ghadge. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
